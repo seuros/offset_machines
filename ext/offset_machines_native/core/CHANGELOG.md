@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/seuros/offset_machines/compare/offset-machines-v0.6.0...offset-machines-v0.6.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([3913867](https://github.com/seuros/offset_machines/commit/39138678db9f64ab4c746ff8eb2b6f6d2123a895))
+
 ## [0.6.0](https://github.com/seuros/offset_machines/compare/offset-machines-v0.5.0...offset-machines-v0.6.0) (2026-11-16)
 
 
